@@ -23,7 +23,7 @@ export function SiteFooter() {
 
         <nav aria-label="Footer" className="mt-12 border-t-2 border-ink pt-6 lg:mt-16">
           <ul className="flex flex-wrap gap-x-5 gap-y-3 text-sm font-extrabold xl:justify-between">
-            {navSections.map((s) => (
+            {navSections.filter((s) => !s.sub || s.part === 4).map((s) => (
               <li key={s.id}>
                 <button type="button" onClick={() => scrollTo(s.id)} className="underline-offset-4 hover:underline">
                   {s.label}

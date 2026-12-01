@@ -433,3 +433,14 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* External showcase: the Sean Paul equaliser */
+@keyframes eq {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}

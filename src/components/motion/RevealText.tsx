@@ -5,6 +5,7 @@ import { gsap, MOTION_OK, MOTION_REDUCED, SplitText, useGSAP } from "@/lib/gsap"
 
 type Props = {
   as?: ElementType;
+  id?: string;
   className?: string;
   children: ReactNode;
   /** Delay before the first line moves, in seconds. */
@@ -12,7 +13,7 @@ type Props = {
 };
 
 /** Text that reveals line by line as it scrolls into view (a gentle fade with reduced motion). */
-export function RevealText({ as: Tag = "p", className, children, delay = 0 }: Props) {
+export function RevealText({ as: Tag = "p", id, className, children, delay = 0 }: Props) {
   const ref = useRef<HTMLElement>(null);
 
   useGSAP(
@@ -47,7 +48,7 @@ export function RevealText({ as: Tag = "p", className, children, delay = 0 }: Pr
   );
 
   return (
-    <Tag ref={ref} className={className}>
+    <Tag ref={ref} id={id} className={className}>
       {children}
     </Tag>
   );

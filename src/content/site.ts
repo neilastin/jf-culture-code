@@ -7,7 +7,7 @@ import type { Office, StoryType, ValueId } from "./types";
 /** `part` is the Code's part number; the three values sit inside Part 4 as sub-sections. */
 export type NavSection = { id: string; label: string; part?: number; sub?: boolean };
 
-export const PART_COUNT = 6;
+export const PART_COUNT = 8;
 
 export const navSections: NavSection[] = [
   { id: "cover", label: "Culture Code" },
@@ -19,7 +19,17 @@ export const navSections: NavSection[] = [
   { id: "open", label: "Open", part: 4, sub: true },
   { id: "proactive", label: "Proactive", part: 4, sub: true },
   { id: "the-promise", label: "The Promise", part: 5 },
-  { id: "shape-the-code", label: "Shape the Code", part: 6 },
+  // External showcase prototype: Parts 6-8 replace Shape the Code.
+  { id: "join-us", label: "Thinking of Joining?", part: 6 },
+  { id: "the-deal", label: "The Deal, in Full", part: 6, sub: true },
+  { id: "how-you-grow", label: "How You'll Grow", part: 6, sub: true },
+  { id: "no-surprises", label: "No Surprises", part: 6, sub: true },
+  { id: "most-admired", label: "Most Admired, In the Open", part: 7 },
+  { id: "open-scoreboard", label: "The Open Scoreboard", part: 7, sub: true },
+  { id: "rituals", label: "Rituals Worth Stealing", part: 7, sub: true },
+  { id: "what-we-got-wrong", label: "What We Got Wrong", part: 7, sub: true },
+  // Part 8 sits behind a reveal button (HiddenClientIdeas), so its sections have no sub-dots.
+  { id: "for-clients", label: "Why Culture Wins Clients", part: 8 },
 ];
 
 export const valueMeta: Record<
