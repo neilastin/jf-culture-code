@@ -28,9 +28,8 @@ export const navSections: NavSection[] = [
   { id: "open-scoreboard", label: "The Open Scoreboard", part: 7, sub: true },
   { id: "rituals", label: "Rituals Worth Stealing", part: 7, sub: true },
   { id: "what-we-got-wrong", label: "What We Got Wrong", part: 7, sub: true },
+  // Part 8 sits behind a reveal button (HiddenClientIdeas), so its sections have no sub-dots.
   { id: "for-clients", label: "Why Culture Wins Clients", part: 8 },
-  { id: "the-chain", label: "Culture In, Results Out", part: 8, sub: true },
-  { id: "assemble", label: "Assemble Your Team", part: 8, sub: true },
 ];
 
 export const valueMeta: Record<

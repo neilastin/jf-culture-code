@@ -6,6 +6,7 @@ import { HowYouGrow } from "./HowYouGrow";
 import { NoSurprises } from "./NoSurprises";
 import { Rituals } from "./Rituals";
 import { Scoreboard } from "./Scoreboard";
+import { HiddenClientIdeas } from "./HiddenClientIdeas";
 import { ChapterOpener } from "./Shared";
 import { TheDeal } from "./TheDeal";
 import { WhatWeGotWrong } from "./WhatWeGotWrong";
@@ -44,12 +45,10 @@ export function MostAdmired() {
 export function ForClients() {
   const c = chapters.forClients;
   return (
-    <>
-      <Part id={c.id}>
-        <ChapterOpener {...c} audience="clients" field="bg-[#c9c6ff]" photos={["photos/proactive-desk", "photos/via-proactive-clients", "photos/open-candid"]} />
-      </Part>
+    <HiddenClientIdeas id={c.id}>
+      <ChapterOpener {...c} audience="clients" field="bg-[#c9c6ff]" photos={["photos/proactive-desk", "photos/via-proactive-clients", "photos/open-candid"]} />
       <CultureChain />
       <AssembleTeam />
-    </>
+    </HiddenClientIdeas>
   );
 }

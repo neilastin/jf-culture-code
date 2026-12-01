@@ -9,6 +9,7 @@ Branch: `external-showcase`. This is an experiment in turning the internal Cultu
   - Part 6: Thinking of Joining? (candidates)
   - Part 7: Most Admired, In the Open (the industry)
   - Part 8: Why Culture Wins Clients (clients)
+- **Part 8 (clients) is hidden behind a button** ("We had some ideas for if potential clients land on this…"), because we weren't sure the client ideas are right. Clicking it reveals the Part. It lives in `src/components/external/HiddenClientIdeas.tsx`. The side rail keeps Part 8 but drops its sub-dots.
 - Every new section carries a **"New idea · For …" tag**, so it's obvious in the meeting who each one is for.
 - Claims that still need checking carry a **"To confirm" chip**. Placeholder figures are in **[square brackets]**. Example content is labelled **Example**.
 - The nav bar now shows Part n / 8, and the side rail has sub-dots for the new sections. The footer lists the new Parts.
